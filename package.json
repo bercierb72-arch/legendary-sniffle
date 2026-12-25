@@ -19,7 +19,7 @@
     "db:studio": "cd database && npx prisma studio"
   },
   "devDependencies": {
-    "turbo": "^1.11.2",
+    "turbo": "^2.11.17",
     "prettier": "^3.0.0",
     "typescript": "^5.2.0"
   },
